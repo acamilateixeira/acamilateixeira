@@ -18,7 +18,8 @@ Desenvolvo, integro e sustento aplicações em contextos de serviços financeiro
 | --- | --- |
 | **TripFlow** | API Laravel de viagens corporativas. Usei locks para proteger o orçamento, idempotência para reenvios e outbox com RabbitMQ para publicar eventos depois do commit. A demo usa um fornecedor simulado. [Código e documentação](https://github.com/acamilateixeira/Tripflow) |
 | **Bora** | App solicitado pela Prefeitura de Conceição do Mato Dentro (MG) para registrar corridas de motoristas contratados, solicitantes, destinos, contatos e elegibilidade por órgão. Usei React Native, Expo e Supabase e separei o pedido da atribuição e o vínculo da disponibilidade. [Código e documentação](https://github.com/acamilateixeira/Bora) |
-| **Livit Live Controller** | Controlador local de TikTok LIVE criado diante do custo de vários overlays e do limite de um Mac com 8 GB de RAM. Separei prévia e saída, usei um motor de jogos compartilhado e criei uma extensão para a fila de música. [Estudo de caso](https://acamilateixeira.github.io/camilat/#livit-live-controller) |
+| **Livit Live Controller** | Controlador local da live da Livit, host virtual feita com IA no TikTok LIVE, criado diante do custo de vários overlays e do limite de um Mac com 8 GB de RAM. Separei prévia e saída, usei um motor de jogos compartilhado e criei uma extensão para a fila de música. [Estudo de caso](https://acamilateixeira.github.io/camilat/#livit-live-controller) |
+| **Nexora Core** | Carteira digital em Laravel 13 e MySQL 8.4 com livro-razão imutável em centavos. Triggers e permissões impedem a aplicação de mexer no saldo, carteiras travam em ordem fixa e a idempotency key evita duplicidade. A paginação por cursor levou o extrato com 1 milhão de lançamentos de até 2,2 s para menos de 100 ms. [Código e documentação](https://github.com/acamilateixeira/nexora-ct) |
 | **GEMP** | Laboratório de comparação de crédito em Go, React e TypeScript. Consulta provedores em paralelo e preserva ofertas válidas quando um falha. [Código e documentação](https://github.com/acamilateixeira/GEMP) |
 | **Sorteador** | App Angular para sortear nomes e números no navegador. [Demo pública](https://acamilateixeira.github.io/sorteador-web/) · [Código](https://github.com/acamilateixeira/sorteador-web) |
 
@@ -42,7 +43,7 @@ Desenvolvo, integro e sustento aplicações em contextos de serviços financeiro
 
 **Stack:** PHP, Laravel, TypeScript, React, Vue, React Native, Node.js, Python, PostgreSQL, MySQL, Oracle APEX/PLSQL e Salesforce. Experiência com Docker, Linux, GitLab CI/CD e GitHub Actions.
 
-**Formação:** Análise e Desenvolvimento de Sistemas pela Unibta e Processos Gerenciais pela Estácio. Ciência da Computação em andamento. Formação complementar em Engenharia de Software Moderna pela UFMG e trilha Salesforce Admin / App Builder.
+**Formação:** Pós-graduação em Gestão de Produtos Digitais pela PUC, Análise e Desenvolvimento de Sistemas pela Unibta e Processos Gerenciais pela Estácio. Ciência da Computação em andamento. Formação complementar em Engenharia de Software Moderna pela UFMG e trilha Salesforce Admin / App Builder.
 
 ## English
 
@@ -56,7 +57,8 @@ I build, integrate, and support applications across financial services, ERP, e-c
 | --- | --- |
 | **TripFlow** | A Laravel corporate travel API. I used locks to protect budgets, idempotency to handle retries, and an outbox with RabbitMQ to publish events after commit. The demo uses a simulated supplier. [Code and documentation](https://github.com/acamilateixeira/Tripflow/blob/main/README.en.md) |
 | **Bora** | A mobile app requested by the municipality of Conceição do Mato Dentro, Brazil, to track contracted drivers' rides, requesters, destinations, contacts, and eligibility. I used React Native, Expo, and Supabase and separated requests from assignments and membership from availability. [Code and documentation](https://github.com/acamilateixeira/Bora/blob/main/README.en.md) |
-| **Livit Live Controller** | A local TikTok LIVE controller built around the cost of multiple overlay tools and the constraints of an 8 GB Mac. I separated preview from broadcast output, used a shared game engine, and built a music queue extension. [Case study](https://acamilateixeira.github.io/camilat/#livit-live-controller) |
+| **Livit Live Controller** | A local controller for TikTok LIVE streams hosted by Livit, an AI-made virtual character, built around the cost of multiple overlay tools and the constraints of an 8 GB Mac. I separated preview from broadcast output, used a shared game engine, and built a music queue extension. [Case study](https://acamilateixeira.github.io/camilat/#livit-live-controller) |
+| **Nexora Core** | A Laravel 13 and MySQL 8.4 digital wallet with an immutable ledger in cents. Triggers and grants stop the application from changing balances, wallets are locked in a fixed order, and an idempotency key prevents duplicates. Cursor pagination took a 1-million-entry statement from up to 2.2 s down to under 100 ms. [Code and documentation](https://github.com/acamilateixeira/nexora-ct) |
 | **GEMP** | A Go, React, and TypeScript credit comparison lab. It calls providers in parallel and preserves valid offers when one fails. [Code and documentation](https://github.com/acamilateixeira/GEMP/blob/main/README.en.md) |
 | **Sorteador** | An Angular draw tool for names and numbers that runs in the browser. [Live demo](https://acamilateixeira.github.io/sorteador-web/) · [Code](https://github.com/acamilateixeira/sorteador-web/blob/main/README.en.md) |
 
@@ -80,6 +82,6 @@ I build, integrate, and support applications across financial services, ERP, e-c
 
 **Stack:** PHP, Laravel, TypeScript, React, Vue, React Native, Node.js, Python, PostgreSQL, MySQL, Oracle APEX/PLSQL, and Salesforce. Experience with Docker, Linux, GitLab CI/CD, and GitHub Actions.
 
-**Education:** Systems Analysis and Development at Unibta and Business Process Management at Estácio. Computer Science degree in progress. Further study in Modern Software Engineering at UFMG and the Salesforce Admin / App Builder learning track.
+**Education:** Postgraduate degree in Digital Product Management at PUC, Systems Analysis and Development at Unibta and Business Process Management at Estácio. Computer Science degree in progress. Further study in Modern Software Engineering at UFMG and the Salesforce Admin / App Builder learning track.
 
 [Portfolio](https://acamilateixeira.github.io/camilat/) · [LinkedIn](https://www.linkedin.com/in/acamilateixeira/)
